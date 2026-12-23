@@ -1,0 +1,71 @@
+{
+  "schema": "cide.wcide.proof_of_reserve.v1",
+  "updatedAt": "2026-12-23T19:55:00+03:00",
+  "asset": {
+    "name": "Wrapped CIDE",
+    "symbol": "wCIDE",
+    "decimals": 8,
+    "maxSupply": "225000000",
+    "transferTaxBps": 0,
+    "blacklistEnabled": false,
+    "backingRatio": "1:1 CIDE Layer-1"
+  },
+  "contracts": {
+    "ethereum": {
+      "chainId": 1,
+      "address": "0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "explorer": "https://etherscan.io/token/0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "verified": true,
+      "currentTotalSupply": "1000"
+    },
+    "base": {
+      "chainId": 8453,
+      "address": "0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "explorer": "https://basescan.org/token/0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "verified": true,
+      "currentTotalSupply": "0"
+    }
+  },
+  "governance": {
+    "type": "Safe Multi-Sig (3/4)",
+    "safeAddress": "0x028fC61EFb0eD1b7059d6fB9E07FBA14173E760c",
+    "threshold": 3,
+    "ownersCount": 4,
+    "ethereumAuthorityTransferTx": "0xc6ff66869c7e80aa6149a3fc5d7f03a7b3a66ce5112b2ddb03696ac72149eec8",
+    "baseAuthorityProposalTx": "0x05396320679e9dd052478d5ccc73436ec29cc917bc5e443ac73bb4d712caf736",
+    "singleEoaAuthorityRemoved": true
+  },
+  "liquidityPools": [
+    {
+      "dex": "Uniswap V3",
+      "network": "Ethereum",
+      "pair": "wCIDE/WETH",
+      "feeTier": "0.3%",
+      "poolAddress": "0x557c25b184075495a0c6e3c3447f4dff8704a302",
+      "url": "https://app.uniswap.org/explore/pools/ethereum/0x557c25b184075495a0c6e3c3447f4dff8704a302"
+    },
+    {
+      "dex": "Uniswap V3",
+      "network": "Ethereum",
+      "pair": "wCIDE/USDT",
+      "feeTier": "0.3%",
+      "poolAddress": "0x65a388943c249411ee756a3df048e5542538d00c",
+      "url": "https://app.uniswap.org/explore/pools/ethereum/0x65a388943c249411ee756a3df048e5542538d00c"
+    }
+  ],
+  "official": {
+    "website": "https://cidenetwork.com",
+    "hub": "https://cidenetwork.com/wcide/",
+    "dex": "https://cidenetwork.com/tr/dex/",
+    "tokenList": "https://cidenetwork.com/assets/cide_tokenlist.json",
+    "logoPng": "https://cidenetwork.com/assets/cide_logo_256.png",
+    "logoSvg": "https://cidenetwork.com/assets/cide_logo_32x32.svg",
+    "x": "https://x.com/CIDEnetwork",
+    "telegram": "https://t.me/cidenetwork",
+    "email": "info@cidenetwork.com"
+  },
+  "base_bridge_authority": "0x028fC61EFb0eD1b7059d6fB9E07FBA14173E760c",
+  "base_multisig_verified": true,
+  "ethereum_bridge_authority": "0x028fC61EFb0eD1b7059d6fB9E07FBA14173E760c",
+  "ethereum_multisig_verified": true
+}

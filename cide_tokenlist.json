@@ -1,0 +1,34 @@
+{
+  "name": "CIDE Network Official Token List",
+  "timestamp": "2026-12-23T04:15:00Z",
+  "version": {
+    "major": 1,
+    "minor": 1,
+    "patch": 0
+  },
+  "logoURI": "https://cidenetwork.com/assets/cide_logo_256.png",
+  "keywords": [
+    "cide",
+    "wcide",
+    "defi",
+    "mainnet"
+  ],
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "name": "Wrapped CIDE",
+      "symbol": "wCIDE",
+      "decimals": 8,
+      "logoURI": "https://cidenetwork.com/assets/cide_logo_256.png"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xBAaC12868348DCCAA67E4cEC2D42fea5A6bD1133",
+      "name": "Wrapped CIDE",
+      "symbol": "wCIDE",
+      "decimals": 8,
+      "logoURI": "https://cidenetwork.com/assets/cide_logo_256.png"
+    }
+  ]
+}
